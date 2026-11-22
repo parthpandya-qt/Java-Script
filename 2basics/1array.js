@@ -58,3 +58,107 @@ console.log(myn2);
 
 //spilce : it is used to take perticular part from the array by removing it fromm the array itself ,  first part is starting index and second part is ending index we do not exclude it
 // imp 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Deep Copy vs Shallow Copy in JavaScript
+// In JavaScript, shallow copy and deep copy are two ways of copying objects and arrays.
+
+// The main difference is how they handle nested objects and references.
+// 1. Shallow Copy
+// A shallow copy creates a new object, but nested objects are still shared between the original and copied objects.
+
+// Example:
+// const original = {
+//     name: "Parth",
+//     age: 22,
+//     address: {
+//         city: "Indore"
+//     }
+// };
+
+// // Shallow copy
+// const copy = { ...original };
+
+// copy.name = "Rahul";
+// copy.address.city = "Mumbai";
+
+// console.log(original.name);         // Parth
+// console.log(original.address.city); // Mumbai
+
+
+// Why did this happen?
+// - name is a primitive value, so changing it in the copy does not affect the original.
+// - address is an object, so both objects reference the same nested object.
+// Shallow copy memory representation
+// Original object
+
+// name: Parth
+
+// address: reference A
+
+
+// Copied object
+
+// name: Rahul
+
+// address: reference A
+
+// Both point to the same nested object
+
+// Shared address object
+
+// city: Mumbai
+
+
+// Methods to create shallow copies
+// // Using spread operator
+// const copy1 = { ...original };
+
+// // Using Object.assign()
+// const copy2 = Object.assign({}, original);
+
+// // Using array spread
+// const arrCopy = [...originalArray];
+
+// // Using slice()
+// const arrCopy2 = originalArray.slice();
+
+
+
+// 2. Deep Copy
+// A deep copy creates a completely independent copy, including nested objects.
+
+// Changes to the copied object do not affect the original.
+
+// Example:
+// const original = {
+//     name: "Parth",
+//     age: 22,
+//     address: {
+//         city: "Indore"
+//     }
+// };
+
+// // Deep copy
+// const copy = structuredClone(original);
+
+// copy.address.city = "Mumbai";
+
+// console.log(original.address.city); // Indore
+// console.log(copy.address.city);     // Mumbai

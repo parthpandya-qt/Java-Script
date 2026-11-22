@@ -37,7 +37,7 @@ const add = function(a,b){
 }
 
 
-// type of all the nom primitive type of data type is object accept fnction its datatype is function itself
+// type of all the nom primitive type of data type is object accept function its datatype is function itself
 console.log(typeof arr )  // output object
 console.log(typeof object) //output object
 console.log(typeof add) //output function
@@ -64,12 +64,12 @@ Return type of variables in JavaScript
 /*
 +++++++++++++++++++++++++MEMORY+++++++++++++++++
 types:2
-1:stack(primitive){tou are given copy of the value}
+1:stack(primitive){you are given copy of the value}
 2:heap(non-primitive){you are given the reference to the memory}
 */
 
 //stack
-
+ 
 let userOne = "Parth Pandya"
 let userTwo = userOne //here you are give copy of userOne so when you will change it, it will change the copied value not the real value , realvalue will remain the same
 userTwo = "Aryan"

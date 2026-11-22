@@ -1,5 +1,5 @@
-const date = new Date().getDate()
-console.log(date)
+const date = new Date()
+console.log(date.getDate())
 
 
 const newdate = new Date()    //date is object in javascript
@@ -30,3 +30,8 @@ newDate.toLocaleString('default', {
     weekday: "long",
     
 })
+
+
+
+
+console.log(typeof time)
