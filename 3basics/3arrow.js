@@ -43,9 +43,9 @@ const add =(num1,num2)=>{
 console.log(add(34,54))
 
 
-//+++++++++++++++++++++++++ if cuely brackets is used than return will be needed otherwise it is not needed
+//+++++++++++++++++++++++++ if curly brackets is used than return will be needed otherwise it is not needed
 
-const multiply = (num1,num2) => num1*num2   
+const multiply = (num1,num2) => num1*num2   // implicit return  
 
 console.log(multiply(3,3))
 
@@ -60,3 +60,46 @@ console.log(devide(4,4))
 
 const name = ()=>{return {fullname:"Parth Pandya"}  }
 console.log(name())
+
+
+
+
+
+
+
+
+/*
+===========================================================================
+  ARROW FUNCTIONS (=>) VS. NORMAL FUNCTIONS (function) — QUICK REFERENCE
+===========================================================================
+
+  1. `this` BINDING (Core Difference)
+     - Normal Function : Dynamic `this` (depends on HOW/WHO calls it).
+     - Arrow Function  : Lexical `this` (inherits `this` from enclosing scope).
+
+  2. CONSTRUCTORS (`new`)
+     - Normal Function : Can be used with `new` (has `.prototype`).
+     - Arrow Function  : Cannot be used with `new` (throws TypeError).
+
+  3. `arguments` OBJECT
+     - Normal Function : Has built-in `arguments` object.
+     - Arrow Function  : No `arguments` object (use rest params `...args`).
+
+  4. HOISTING
+     - Normal Function : Function declarations are hoisted (callable before definition).
+     - Arrow Function  : Not hoisted (behaves like const/let variable).
+
+  5. SYNTAX & IMPLICIT RETURN
+     - Normal Function : Always requires explicit `return`.
+     - Arrow Function  : Implicit return for single expressions without `{}`.
+
+  6. GENERATOR FUNCTIONS
+     - Normal Function : Supported (`function*`).
+     - Arrow Function  : Not supported.
+
+---------------------------------------------------------------------------
+  WHEN TO USE WHICH:
+  - Use Arrow Functions  -> Callbacks (.map, .filter, setTimeout), preserving outer `this`.
+  - Use Normal Functions -> Object methods, constructors, generators, dynamic `this`.
+===========================================================================
+*/

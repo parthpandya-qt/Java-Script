@@ -25,7 +25,7 @@ const user ={
 const {name} = user  // normal destrure 
 console.log(name)
 
-const{name:{userName }}=user //nested destructuring
+const{name:{userName}}=user //nested destructuring
 console.log(userName)
 
 

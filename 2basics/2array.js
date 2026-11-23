@@ -18,7 +18,7 @@ console.log(realArray)
 console.log(Array.isArray("Parth")) // checks if it is array
 console.log(Array.from("Parth")) //coverts to array
 
-console.log(Array.from({name:"Parth Panday"})) //interesting
+console.log(Array.from({name:"Parth Panday"})) //output will be empty array
 
 let score1=10
 let score2=20

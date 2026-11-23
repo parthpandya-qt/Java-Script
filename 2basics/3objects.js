@@ -1,12 +1,16 @@
 //behind the track key is stored as string
 
 
+//singleton object 
+
+
 const mySym = Symbol("Parth")
 
-
+//Object.create  here object will be declared with the help of singleton object
 
 const user = {
-    name : "Parth Pandya",
+    name : "Parth",
+    "Name":"Parth Pandya",
     age:21,
     course: "B-TECH",
     brach:"Computer Science", 
@@ -17,7 +21,7 @@ const user = {
 console.log(user)
 console.log(user.age) //way to access property
 
-
+console.log(user["Name"]) // this is the only way to access this type of key
 console.log(user["name"])//another  way to access property
 
 console.log(user[mySym]) // used to access the Symbol
@@ -38,5 +42,5 @@ user.newGreeting = function(){
     console.log(`hell ${this.name}`)
 }
 
-console.log(user.newGreeting) //return the function
+console.log(user.newGreeting) //return the function  function will not get executed
 console.log(user.newGreeting()) // return reference to  the function
