@@ -123,3 +123,33 @@ function add(a, b) {
 console.log(add(10, 20)); // 30
 
 */
+
+
+
+
+
+
+
+
+
+console.log(typeof 10);       // number
+console.log(typeof 10.5);     // number
+console.log(typeof "10");     // string
+console.log(typeof true);     // boolean
+console.log(typeof 123n);     // bigint
+console.log(typeof undefined); // undefined
+console.log(typeof null);     // object
+
+
+
+
+let arr = [10, 20, 30];
+let obj = { name: "Parth", age: 21 };
+
+function greet() {
+    console.log("Hello");
+}
+
+console.log(typeof arr);  //object
+console.log(typeof obj);  //object
+console.log(typeof greet);  //function

@@ -15,6 +15,8 @@
     div.setAttribute("title","gennerated title")
     div.style.backgroundColor = "green"
     div.innerText="Parth Pandya is fool"
+    const text  = document.createTextNode("chai aur code")   // more optimsed then .innertext
+    div.append(text)
     console.log(div)
     document.body.appendChild(div)
 </script>

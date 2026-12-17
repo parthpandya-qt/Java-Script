@@ -45,18 +45,21 @@
 </body>
 <script>
     
-
-
+    
 
     // document.getElementById('owl').addEventListener('click',function(e){ console.log("only owl"), e.stopPropagation() },false)  // returns the object property of e  
+    // document.getElementById('images').addEventListener('click',function(e){ console.log("whole the images") },false)    // is the event propagation made is truew than this will be consoled first than the upper one or if it is false than the upper one will be consoled than this one
+    
+
     // // e.stopPropagation()  this thill stop the propagation 
     
+
+    // e.preventDefault()  stops the browser from executing its default action for that event.
     
     // //The third argument of addEventListener controls event propagation mode.
     // //false	Event uses event bubbling (default)     Event travels from child → parent → document
     // //true	Event uses event capturing      Event travels from parent → child.
     
-    // document.getElementById('images').addEventListener('click',function(e){ console.log("whole the images") },false)    // is the event propagation made is truew than this will be consoled first than the upper one or if it is false than the upper one will be consoled than this one
 
 
 
@@ -71,12 +74,22 @@
     document.querySelector('#images').addEventListener('click',function(e){
         console.log(e.target.parentNode)
         const value = e.target.parentNode
+        
+        
+        //value.remove() this is first method
+       
+       // value.parentNode.removeChild(value)    this is second method
+        
+        
         if (e.target.tagName==='IMG') {
             value.remove()
-        }
+        }     // this is third method
         
 
+
     })
+
+    //document.querySelector('#river').addEventListener('click',(e)=>{e.target.style.borderRadius = "50%";},false)
 
 </script>
 </html>
